@@ -1,0 +1,25 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Reports and local evidence
+reports/*
+!reports/.gitkeep
+before-after-evidence/*
+!before-after-evidence/.gitkeep
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
